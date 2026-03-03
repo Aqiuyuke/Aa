@@ -1,0 +1,4 @@
+repository "My project@tj_aqiufilm@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
